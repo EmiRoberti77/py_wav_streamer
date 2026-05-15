@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem -Path \"C:\\\\code\\\\OAIX_audio_streaming\" -Recurse | ForEach-Object { $_.FullName })"
+    ]
+  }
+}

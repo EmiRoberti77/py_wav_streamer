@@ -1,0 +1,11 @@
+[project]
+name = "oaix-audio-streaming"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.4.4",
+    "pyaudio>=0.2.14",
+    "pydantic>=2.13.4",
+    "sounddevice>=0.5.5",
+    "soundfile>=0.13.1",
+]
